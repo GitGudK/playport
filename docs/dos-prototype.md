@@ -13,3 +13,11 @@ Use Xcode's cross-assembler tooling to verify the checked-in game binary. Set th
 cmp "$PLAYPORT_BUILD_DIR/BEACON.COM" Sources/PlayportCore/Resources/BEACON.COM
 swift test --scratch-path "$PLAYPORT_BUILD_DIR/swiftpm" --cache-path "$PLAYPORT_CACHE_DIR"
 ```
+
+## Play the prototype
+
+Open Playport on the iPhone and tap **Install Demo**, then **Beacon Rescue**. Use the two touch buttons to enter your choices. Progress is saved after each choice. When you quit the app and reopen the game, it returns to the same round. Use **Restart** to start a fresh game or **Remove Game** to uninstall it with or without saving progress.
+
+To exercise iPhone Files import, transfer the repository's `Sources/PlayportCore/Resources/BEACON.COM` to the Files app and choose it with **Import from Files**. Playport copies the exact supported binary into its own storage and keeps the source file. The prototype accepts this one game build.
+
+Run the install, play, quit, reopen, and complete smoke test on a signing-enabled iPhone using the Playport Xcode scheme's Test action. The Swift package tests also cover a transferred file, invalid files, and both removal options.
