@@ -5,12 +5,17 @@ options:
 settings:
   base:
     SWIFT_VERSION: "6.0"
+packages:
+  PlayportCore:
+    path: .
 targets:
   Playport:
     type: application
     platform: iOS
     sources:
       - Playport
+    dependencies:
+      - package: PlayportCore
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.gitgudk.playport.prototype
@@ -20,8 +25,22 @@ targets:
         TARGETED_DEVICE_FAMILY: 1
         MARKETING_VERSION: "0.1.0"
         CURRENT_PROJECT_VERSION: "1"
+  PlayportUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - PlayportUITests
+    dependencies:
+      - target: Playport
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.gitgudk.playport.prototype.uitests
+        GENERATE_INFOPLIST_FILE: YES
 schemes:
   Playport:
     build:
       targets:
         Playport: all
+    test:
+      targets:
+        - PlayportUITests
