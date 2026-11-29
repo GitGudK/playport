@@ -1,6 +1,6 @@
 # Playport agent instructions
 
-Follow [the Git Flow workflow](CONTRIBUTING.md) for branch creation and integration. Check the requirements and development plan under `docs/` when the task changes product behavior.
+Follow [the Git Flow workflow](CONTRIBUTING.md) for branch creation and integration. Read the [product requirements](docs/requirements.md) and [development plan](docs/development-plan.md) when the task changes product behavior.
 
 ## Working on a task
 
