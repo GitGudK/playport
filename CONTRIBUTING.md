@@ -37,4 +37,4 @@ Give each agent the task and requirement IDs, acceptance checks, worktree path, 
 
 ## Validation
 
-The repository starts with requirements and tooling. For documentation changes, check links, requirement references, and `git diff --check`. For shell changes, run `sh -n` and exercise worktree creation in a temporary repository. The first iOS milestone adds reproducible device and simulator build commands.
+For documentation changes, check links, requirement references, and `git diff --check`. For shell changes, run `sh -n` and exercise worktree creation in a temporary repository. Use the [iPhone build instructions](docs/ios-development.md) for device and simulator checks.
