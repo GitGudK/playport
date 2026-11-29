@@ -6,3 +6,4 @@ Playport is a proposed iPhone app for playing supported Steam titles locally.
 - [Development plan](docs/development-plan.md) gives the feasibility milestones and first agent tasks.
 - [Contributing](CONTRIBUTING.md) describes Git Flow and isolated agent worktrees.
 - [Agent instructions](AGENTS.md) describe how to take and hand off a task.
+- [iPhone build instructions](docs/ios-development.md) cover the Xcode project and device checks.
